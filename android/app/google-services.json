@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243775748961",
+    "project_id": "hello-translate-81de0",
+    "storage_bucket": "hello-translate-81de0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243775748961:android:f909b3cecacb211c3d6320",
+        "android_client_info": {
+          "package_name": "com.nsb.hellotranslate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXZRy42yM8WVddshMC_cwK0rRMUFoOXfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
